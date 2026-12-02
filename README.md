@@ -80,6 +80,7 @@ Use one file per annotator. Describe the boundary, cite original event indices, 
 ## Methods and maintenance
 
 - [Outcome dimensions and scoring](docs/OUTCOMES.md)
+- [Analyze the archived five-model outcome and progress evaluation](docs/ARCHIVED_EVALUATION.md)
 - [Run the paired SWE-chat session-success evaluation](docs/SWE_CHAT_SESSION_EVAL.md)
 - [Run the paired CollabSkill task-outcome evaluation](docs/COLLABSKILL_TASK_EVAL.md)
 - [Annotation workflow](docs/ANNOTATION.md)
